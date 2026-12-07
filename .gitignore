@@ -9,6 +9,5 @@ htmlcov/
 .pytest_cache/
 report.xml
 PRIVATE-NOTES.md
-.claude/
 .vscode/
 .idea/
